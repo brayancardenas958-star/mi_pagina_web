@@ -1,0 +1,1122 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Proyecto integrador sobre diseño e implementación de una red doméstica."><title>Diseño e implementación de una red doméstica | Network</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+
+    <!-- PORTADA -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">PROYECTO INTEGRADOR I · GRUPO 5</span>
+            <h1>Diseño e implementación<br><span>de una red doméstica</span></h1>
+            <p>Fundamentos de redes, conectividad y telecomunicaciones aplicados a un entorno residencial.</p>
+            <a class="hero-button" href="#introduccion">Explorar el proyecto <span>↓</span></a>
+        </div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </header>
+
+    <hr>
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <nav class="site-nav">
+        <a class="brand" href="#inicio"><span class="brand-mark">⌁</span> NET<span>WORK</span></a>
+        <div class="nav-links">
+            <a href="#introduccion">Introducción</a><a href="#objetivos">Objetivos</a>
+            <a href="#tema11">Marco teórico</a><a href="#tema21">Diseño de red</a><a href="#gestion-equipos">Gestión de equipos</a><a href="#tema31">Conclusiones</a>
+        </div>
+    </nav>
+    <!-- INTRODUCCION -->
+    <main id="inicio">
+
+        <section>
+
+            <h1>1. Introducción</h1>
+
+            <p>
+                En la actualidad, la conectividad digital constituye un pilar fundamental
+                dentro de los hogares modernos. El incremento sostenido de dispositivos
+                inteligentes —como teléfonos móviles, computadoras de escritorio,
+                televisores inteligentes (Smart TV) e impresoras— exige el diseño de
+                infraestructuras de red domésticas eficientes, escalables y seguras.
+            </p>
+
+            <p>
+                El presente informe técnico desarrolla de manera integral el Caso 1:
+                Red Doméstica, correspondiente al curso de Proyecto Integrador I.
+                A través de este documento se fundamentan teóricamente los conceptos
+                esenciales de redes de datos para posteriormente aplicarlos en una
+                propuesta de diseño lógico y físico funcional.
+            </p>
+
+        </section>
+
+        <!-- OBJETIVOS -->
+        <section>
+
+            <h1>2. Objetivos</h1>
+
+            <h2>Objetivo General</h2>
+
+            <p>
+                Diseñar una infraestructura de red doméstica híbrida (cableada e
+                inalámbrica) eficiente y segura, aplicando los fundamentos teóricos
+                de telecomunicaciones y direccionamiento IPv4 para interconectar
+                múltiples dispositivos finales en un entorno residencial.
+            </p>
+
+            <h2>Objetivos Específicos</h2>
+
+            <ul>
+                <li>
+                    Identificar el tipo de red idóneo según las necesidades de
+                    movilidad y ancho de banda del hogar.
+                </li>
+
+                <li>
+                    Seleccionar el hardware de interconexión adecuado para gestionar
+                    el tráfico interno y el acceso a Internet.
+                </li>
+
+                <li>
+                    Establecer una topología de red que garantice disponibilidad
+                    y tolerancia a fallos individuales.
+                </li>
+
+                <li>
+                    Elaborar un esquema lógico-físico de conexión y un plan de
+                    direccionamiento IPv4 privado ordenado.
+                </li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- CAPITULO I -->
+        <section>
+
+            <h1>CAPÍTULO I: MARCO TEÓRICO</h1>
+
+            <!-- 1.1 WLAN -->
+            <article id="tema11">
+
+                <h2>1.1. Tipos de Redes según su Alcance y Medio: Red WLAN</h2>
+
+                <p>
+                    Las redes de computadoras se clasifican, según su extensión
+                    geográfica, en redes de área personal (PAN), redes de área local
+                    (LAN), redes de área metropolitana (MAN) y redes de área amplia
+                    (WAN). Dentro de los entornos residenciales y de pequeña oficina
+                    (SOHO), el estándar predominante es la combinación de una LAN
+                    tradicional con una WLAN (Wireless Local Area Network).
+                </p>
+
+                <p>
+                    Una red WLAN es una red de área local que utiliza ondas de
+                    radiofrecuencia (espectro electromagnético, principalmente en
+                    las bandas de 2.4 GHz y 5 GHz) para transmitir datos entre
+                    dispositivos sin necesidad de cables físicos. Está regulada
+                    bajo la familia de estándares IEEE 802.11 (conocida
+                    comercialmente como Wi-Fi).
+                </p>
+
+                <h3>Características principales de una WLAN:</h3>
+
+                <ul>
+
+                    <li>
+                        <strong>Movilidad y flexibilidad:</strong>
+                        Permite que dispositivos portátiles (smartphones, laptops,
+                        tablets) mantengan conectividad continua mientras se
+                        desplazan dentro del área de cobertura del hogar sin perder
+                        la sesión de trabajo o navegación.
+                    </li>
+
+                    <li>
+                        <strong>Reducción de costos de instalación:</strong>
+                        Elimina la necesidad de realizar obras civiles, perforaciones
+                        o canalizaciones extensas para llevar cableado estructurado
+                        a cada habitación de la vivienda.
+                    </li>
+
+                    <li>
+                        <strong>Escalabilidad inmediata:</strong>
+                        Facilita la incorporación rápida de nuevos equipos a la red
+                        mediante autenticación inalámbrica, sin depender de la
+                        cantidad de puertos físicos disponibles en el equipo central.
+                    </li>
+
+                </ul>
+
+                <h3>Comparativa de bandas de frecuencia en redes WLAN:</h3>
+
+                <ul>
+
+                    <li>
+                        <strong>Banda de 2.4 GHz:</strong>
+                        Opera a menor frecuencia, lo que le otorga un mayor alcance
+                        físico y mejor capacidad de penetración a través de paredes
+                        y obstáculos. Sin embargo, ofrece velocidades de transferencia
+                        más bajas y es susceptible a interferencias de otros aparatos
+                        domésticos (hornos microondas, dispositivos Bluetooth y redes
+                        Wi-Fi vecinas).
+                    </li>
+
+                    <li>
+                        <strong>Banda de 5 GHz:</strong>
+                        Ofrece tasas de transferencia de datos mucho más elevadas
+                        y dispone de una mayor cantidad de canales no solapados
+                        (menor congestión). Es ideal para aplicaciones exigentes
+                        como transmisión de video en 4K o videojuegos en línea,
+                        aunque su señal se atenúa más rápido al atravesar muros sólidos.
+                    </li>
+
+                </ul>
+
+                <h3>Tabla 1. Comparación de las bandas Wi-Fi</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Característica</th><th>2.4 GHz</th><th>5 GHz</th></tr></thead>
+                        <tbody>
+                            <tr><td>Alcance</td><td>Mayor alcance</td><td>Menor alcance</td></tr>
+                            <tr><td>Velocidad habitual</td><td>Más baja</td><td>Más alta</td></tr>
+                            <tr><td>Paredes y obstáculos</td><td>Mejor penetración</td><td>Mayor atenuación</td></tr>
+                            <tr><td>Interferencias</td><td>Más susceptible</td><td>Generalmente menos congestionada</td></tr>
+                            <tr><td>Uso recomendado</td><td>Dispositivos alejados y tareas básicas</td><td>Video HD/4K y juegos en línea cerca del router</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </article>
+
+            <!-- 1.2 MODEM ROUTER -->
+            <article id="tema12">
+
+                <h2>1.2. Dispositivos de Interconexión: El Módem-Router</h2>
+
+                <p>
+                    Para que una red doméstica funcione y tenga salida hacia el
+                    exterior (Internet), requiere dispositivos de interconexión
+                    que operen en distintas capas del modelo de referencia OSI.
+                    En el ámbito residencial, los proveedores de servicios de
+                    Internet (ISP) entregan un dispositivo multifunción conocido
+                    como Módem-Router (o puerta de enlace residencial), el cual
+                    integra tres equipos fundamentales en una sola unidad física:
+                </p>
+
+                <ol>
+
+                    <li>
+
+                        <strong>Módem (Modulador-Demodulador):</strong>
+
+                        <p>
+                            Opera en la Capa 1 (Capa Física) del modelo OSI.
+                            Su función principal es convertir las señales analógicas,
+                            eléctricas o de luz provenientes de la infraestructura
+                            externa del proveedor (cable coaxial, línea telefónica
+                            o fibra óptica mediante ONT) en tramas de datos digitales
+                            comprensibles para los equipos informáticos, y viceversa.
+                            Sin el módem, la red interna no podría comunicarse con
+                            la red del operador de telecomunicaciones.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Router (Enrutador):</strong>
+
+                        <p>
+                            Opera en la Capa 3 (Capa de Red) del modelo OSI.
+                            Es el cerebro lógico de la red doméstica. Se encarga
+                            de analizar las direcciones IP de destino de los paquetes
+                            de datos, determinar la mejor ruta de envío y conectar
+                            la red interna privada (LAN/WLAN) con la red externa
+                            pública (WAN/Internet).
+                        </p>
+
+                        <p>Además, ejecuta funciones críticas como:</p>
+
+                        <ul>
+
+                            <li>
+                                <strong>NAT (Network Address Translation):</strong>
+                                Traduce las direcciones IP privadas de todos los
+                                dispositivos del hogar hacia una única dirección IP
+                                pública asignada por el proveedor, permitiendo que
+                                múltiples equipos naveguen simultáneamente.
+                            </li>
+
+                            <li>
+                                <strong>Servidor DHCP:</strong>
+                                Asigna direcciones IP de forma automática a cada
+                                equipo que se conecta.
+                            </li>
+
+                            <li>
+                                <strong>Firewall básico:</strong>
+                                Filtra el tráfico entrante no solicitado para
+                                proteger los equipos internos.
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Punto de Acceso Inalámbrico (Access Point)
+                        y Switch integrado:</strong>
+
+                        <p>
+                            El Access Point (AP) integrado irradia la señal Wi-Fi
+                            mediante sus antenas para atender a los clientes
+                            inalámbricos, mientras que los puertos Ethernet traseros
+                            (generalmente 4 puertos RJ-45) funcionan como un
+                            conmutador (Switch de Capa 2) para conectar dispositivos
+                            estacionarios mediante cable.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+                <h3>Tabla 2. Función de los componentes del módem-router</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Componente</th><th>Función principal</th><th>Capa OSI relacionada</th></tr></thead>
+                        <tbody>
+                            <tr><td>Módem / ONT</td><td>Adapta la señal del proveedor para la conexión del hogar</td><td>Física (1)</td></tr>
+                            <tr><td>Router</td><td>Conecta redes diferentes y dirige paquetes IP</td><td>Red (3)</td></tr>
+                            <tr><td>Switch</td><td>Conecta equipos dentro de la red local</td><td>Enlace de datos (2)</td></tr>
+                            <tr><td>Access Point</td><td>Permite conectar dispositivos mediante Wi-Fi</td><td>Enlace de datos (2)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </article>
+
+                <figure class="network-figure">
+                    <img src="imagenes/Router.jpg" alt="Vista posterior de un módem-router con puertos Ethernet y conexiones inalámbricas" loading="lazy">
+                    <figcaption>Figura 1. Módem-router: equipo central que distribuye la conexión a los dispositivos de la red doméstica.</figcaption>
+                </figure>
+
+            <!-- 1.3 TOPOLOGIA -->
+            <article id="tema13">
+
+                <h2>1.3. Topologías de Red: Topología en Estrella</h2>
+
+                <p>
+                    La topología de red define la estructura física o lógica en
+                    la que están interconectados los nodos que componen una red
+                    de comunicaciones. Entre las topologías clásicas estudiadas
+                    en redes (bus, anillo, malla, árbol y estrella), la Topología
+                    en Estrella es el estándar universal para redes locales
+                    modernas tanto domésticas como empresariales.
+                </p>
+
+                <p>
+                    En una topología en estrella, todos los dispositivos finales
+                    (denominados hosts, como computadoras, celulares, televisores
+                    o impresoras) se conectan directamente a un nodo central
+                    (en este caso, el Módem-Router). No existe comunicación directa
+                    de cable a cable entre los dispositivos finales; toda transmisión
+                    de datos entre dos equipos de la red pasa obligatoriamente
+                    a través del punto central, el cual conmuta y redirige el
+                    tráfico hacia el destinatario correspondiente.
+                </p>
+
+                <h3>Ventajas de la Topología en Estrella en entornos domésticos:</h3>
+
+                <ul>
+
+                    <li>
+                        <strong>Tolerancia a fallos individuales:</strong>
+                        Si el cable de red de una computadora se daña o un teléfono
+                        celular pierde conexión Wi-Fi, el fallo queda estrictamente
+                        aislado en ese único equipo. El resto de los dispositivos
+                        de la vivienda continúa operando y navegando con total normalidad.
+                    </li>
+
+                    <li>
+                        <strong>Facilidad de diagnóstico y mantenimiento:</strong>
+                        Al converger todas las conexiones físicas y lógicas en
+                        un solo dispositivo central, resulta muy sencillo identificar
+                        qué puerto, cable o cliente presenta problemas de conectividad.
+                    </li>
+
+                    <li>
+                        <strong>Escalabilidad sencilla:</strong>
+                        Agregar un nuevo dispositivo (como un Smart TV adicional)
+                        o desconectar uno existente no requiere detener ni
+                        reconfigurar el funcionamiento de los demás usuarios de la red.
+                    </li>
+
+                </ul>
+
+                <h3>Desventaja principal:</h3>
+
+                <ul>
+
+                    <li>
+                        <strong>Dependencia del nodo central (Punto único de fallo):</strong>
+                        La operatividad completa de la red depende del Módem-Router.
+                        Si este equipo central sufre una avería de hardware, se
+                        desconfigura o pierde suministro eléctrico, toda la
+                        comunicación interna y el acceso a Internet quedan
+                        suspendidos para todos los dispositivos.
+                    </li>
+
+                </ul>
+
+                <h3>Tabla 3. Comparación de topologías de red</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Topología</th><th>Características</th><th>Ventaja</th><th>Desventaja</th></tr></thead>
+                        <tbody>
+                            <tr><td>Estrella</td><td>Todos los equipos se conectan a un nodo central</td><td>Fácil de administrar</td><td>Depende del equipo central</td></tr>
+                            <tr><td>Bus</td><td>Los equipos comparten un cable principal</td><td>Requiere poco cable</td><td>Una falla en el cable afecta la red</td></tr>
+                            <tr><td>Anillo</td><td>Los equipos forman un circuito cerrado</td><td>Tráfico organizado</td><td>Una interrupción puede afectar el anillo</td></tr>
+                            <tr><td>Malla</td><td>Los nodos tienen múltiples conexiones entre sí</td><td>Alta redundancia</td><td>Mayor costo y complejidad</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <figure class="network-figure">
+                    <img src="imagenes/Topologia.jpg" alt="Diagrama de una topología de red en estrella con un switch central y seis equipos" loading="lazy">
+                    <figcaption>Figura 2. Topología en estrella: los dispositivos se conectan a un nodo central.</figcaption>
+                </figure>
+
+            </article>
+
+            <!-- 1.4 MEDIOS -->
+            <article id="tema14">
+
+                <h2>1.4. Medios de Transmisión y Esquema de Conexión Híbrido</h2>
+
+                <p>
+                    El esquema de conexión representa la arquitectura física y
+                    lógica mediante la cual viajan los bits de información entre
+                    los nodos. Una red doméstica moderna emplea un esquema mixto
+                    o híbrido, combinando dos grandes categorías de medios de
+                    transmisión según el tipo de dispositivo a conectar:
+                </p>
+
+                <h3>A. Medios Guiados (Conexión Cableada - Ethernet)</h3>
+
+                <p>
+                    Utilizan un soporte físico sólido para conducir las señales
+                    de datos de un punto a otro. En redes domésticas y de oficina
+                    se emplea el cable de par trenzado no apantallado (UTP),
+                    generalmente de categoría 5e o categoría 6, terminado en
+                    conectores modulares RJ-45 bajo la norma de cableado T568B.
+                </p>
+
+                <ul>
+
+                    <li>
+                        <strong>Características técnicas:</strong>
+                        Permite velocidades simétricas estables de hasta 1 Gbps
+                        (Gigabit Ethernet) en distancias de hasta 100 metros.
+                    </li>
+
+                    <li>
+                        <strong>Aplicación recomendada:</strong>
+                        Equipos estacionarios que consumen alto ancho de banda
+                        o requieren baja latencia y estabilidad constante, tales
+                        como computadoras de escritorio y televisores inteligentes
+                        (Smart TV). El enlace cableado evita caídas de velocidad
+                        provocadas por muros o interferencias electromagnéticas.
+                    </li>
+
+                </ul>
+
+                <h3>B. Medios No Guiados (Conexión Inalámbrica - Wi-Fi)</h3>
+
+                <p>
+                    Transmiten datos a través del aire mediante ondas
+                    electromagnéticas sin necesidad de un conductor físico,
+                    utilizando antenas emisoras y receptoras.
+                </p>
+
+                <ul>
+
+                    <li>
+                        <strong>Características técnicas:</strong>
+                        Su velocidad y estabilidad dependen de la distancia
+                        al router, los obstáculos físicos (paredes de concreto,
+                        vidrios, espejos) y la saturación del espectro radioeléctrico.
+                    </li>
+
+                    <li>
+                        <strong>Aplicación recomendada:</strong>
+                        Dispositivos portátiles que requieren movilidad constante
+                        dentro del hogar (teléfonos inteligentes, laptops) o
+                        periféricos compartidos ubicados en distintas zonas de
+                        la casa (como una impresora multifuncional Wi-Fi),
+                        priorizando la comodidad y la estética sin cables visibles.
+                    </li>
+
+                </ul>
+
+                <h3>Tabla 4. Comparación de medios de transmisión</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Medio</th><th>Tipo</th><th>Ventajas</th><th>Limitaciones</th><th>Uso en el hogar</th></tr></thead>
+                        <tbody>
+                            <tr><td>UTP Cat 5e / Cat 6</td><td>Guiado</td><td>Estable y baja latencia</td><td>Requiere cableado físico</td><td>PC y Smart TV</td></tr>
+                            <tr><td>Fibra óptica</td><td>Guiado</td><td>Alta capacidad y largas distancias</td><td>Necesita equipos y conectores adecuados</td><td>Acceso de Internet del proveedor</td></tr>
+                            <tr><td>Wi-Fi</td><td>No guiado</td><td>Movilidad y facilidad de conexión</td><td>Puede sufrir interferencias y pérdida de señal</td><td>Celulares y laptops</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <figure class="network-figure">
+                    <img src="imagenes/Transmision.jpg" alt="Comparación visual entre transmisión Ethernet por cable y conexión Wi-Fi mediante router" loading="lazy">
+                    <figcaption>Figura 3. Medios de transmisión: Ethernet utiliza cable físico y Wi-Fi transmite datos por ondas de radio.</figcaption>
+                </figure>
+
+            </article>
+
+            <!-- 1.5 IPV4 -->
+            <article id="tema15">
+
+                <h2>1.5. Direccionamiento IPv4 Privado y Subredes</h2>
+
+                <p>
+                    Para que los dispositivos dentro de una red puedan identificarse
+                    y enviarse paquetes de información sin errores, cada interfaz
+                    de red debe contar con un identificador lógico único denominado
+                    dirección IP (Internet Protocol). Bajo el estándar IPv4,
+                    una dirección consta de una secuencia binaria de 32 bits
+                    dividida en cuatro bloques de 8 bits (octetos), expresados
+                    en formato decimal punteado (por ejemplo: 192.168.1.1).
+                </p>
+
+                <h3>Direcciones IP Públicas vs. Privadas (Estándar RFC 1918)</h3>
+
+                <p>
+                    Debido al límite matemático de direcciones IPv4 disponibles
+                    a nivel mundial, el organismo IETF estableció mediante el
+                    estándar RFC 1918 bloques específicos de direcciones reservadas
+                    para uso exclusivo dentro de redes internas (privadas).
+                    Estas direcciones no son enrutables directamente en Internet
+                    y pueden reutilizarse libremente en millones de hogares
+                    distintos sin causar conflictos globales. Para redes
+                    domésticas se utiliza el bloque de Clase C:
+                </p>
+
+                <ul>
+
+                    <li>
+                        <strong>Rango privado de Clase C:</strong>
+                        Desde 192.168.0.0 hasta 192.168.255.255.
+                    </li>
+
+                    <li>
+                        <strong>Red seleccionada para el proyecto:</strong>
+                        192.168.1.0 con máscara de subred 255.255.255.0
+                        (notación CIDR /24).
+                    </li>
+
+                </ul>
+
+                <h3>Estructura y componentes de la subred 192.168.1.0/24:</h3>
+
+                <ul>
+
+                    <li>
+                        <strong>Dirección de Red (192.168.1.0):</strong>
+                        Es el identificador general de toda la subred.
+                        No puede ser asignada a ninguna computadora ni
+                        dispositivo final.
+                    </li>
+
+                    <li>
+                        <strong>Puerta de Enlace Predeterminada / Default Gateway
+                        (192.168.1.1):</strong>
+                        Es la dirección IP asignada a la interfaz LAN del
+                        Módem-Router. Actúa como el punto de salida hacia redes
+                        externas (Internet) para todos los dispositivos locales.
+                    </li>
+
+                    <li>
+                        <strong>Direcciones de Host útiles
+                        (192.168.1.2 hasta 192.168.1.254):</strong>
+                        Representa un total de 253 direcciones IP disponibles
+                        que pueden asignarse individualmente a computadoras,
+                        celulares, televisores e impresoras dentro del hogar.
+                    </li>
+
+                    <li>
+                        <strong>Dirección de Broadcast (192.168.1.255):</strong>
+                        Dirección especial reservada para enviar paquetes de
+                        difusión simultánea a todos los dispositivos conectados
+                        en la misma red local.
+                    </li>
+
+                </ul>
+
+                <h3>Tabla 5. Datos principales de la subred del proyecto</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Elemento</th><th>Valor</th><th>Descripción</th></tr></thead>
+                        <tbody>
+                            <tr><td>Dirección de red</td><td>192.168.1.0</td><td>Identifica la subred</td></tr>
+                            <tr><td>Máscara</td><td>255.255.255.0</td><td>Indica la parte de red y de host</td></tr>
+                            <tr><td>Prefijo CIDR</td><td>/24</td><td>24 bits corresponden a la red</td></tr>
+                            <tr><td>Gateway</td><td>192.168.1.1</td><td>Salida de los equipos hacia otras redes</td></tr>
+                            <tr><td>Hosts utilizables</td><td>192.168.1.1 – 192.168.1.254</td><td>Rango de direcciones asignables (reservando el gateway usado)</td></tr>
+                            <tr><td>Broadcast</td><td>192.168.1.255</td><td>Dirección para difusión en la subred</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <figure class="network-figure">
+                    <img src="imagenes/Direccion.jpg" alt="Esquema de direccionamiento IP de una red doméstica con router y dispositivos conectados" loading="lazy">
+                    <figcaption>Figura 4. Ejemplo de direccionamiento IPv4 para los equipos conectados a una red local.</figcaption>
+                </figure>
+
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- CAPITULO II -->
+        <section>
+
+            <h1>CAPÍTULO II: DESARROLLO DEL CASO 1 – RED DOMÉSTICA</h1>
+
+            <!-- 2.1 DIAGNOSTICO -->
+            <article id="tema21">
+
+                <h2>2.1. Diagnóstico y Solución Propuesta</h2>
+
+                <p>
+                    Tras analizar los requerimientos operativos de una vivienda
+                    familiar que cuenta con equipos estacionarios de trabajo/
+                    entretenimiento y dispositivos móviles personales, el Grupo 5
+                    propone la siguiente arquitectura de solución paso a paso:
+                </p>
+
+                <ol>
+
+                    <li>
+                        <strong>Identificación del tipo de red:</strong>
+
+                        <p>
+                            Se implementa una Red WLAN (Wireless Local Area Network)
+                            integrada con enlaces cableados Ethernet (arquitectura
+                            doméstica híbrida). Esta decisión responde a la necesidad
+                            de ofrecer libertad de movimiento para los teléfonos
+                            celulares dentro de toda la casa, evitando costos
+                            elevados de cableado interno, mientras se asegura
+                            máximo rendimiento para los equipos fijos.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>Selección de los dispositivos de interconexión:</strong>
+
+                        <p>
+                            Se selecciona un Módem-Router inalámbrico de doble banda
+                            (2.4 GHz y 5 GHz) con puertos Gigabit Ethernet integrados.
+                            Este equipo centraliza la recepción de la señal del
+                            proveedor de Internet (ISP), realiza la traducción de
+                            direcciones (NAT), administra la asignación automática
+                            mediante DHCP y provee cobertura Wi-Fi a toda la vivienda.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>Propuesta de topología adecuada:</strong>
+
+                        <p>
+                            Se adopta la Topología en Estrella, ubicando al
+                            Módem-Router en una posición céntrica y elevada dentro
+                            de la vivienda para optimizar la propagación de la
+                            señal inalámbrica. Todos los dispositivos finales
+                            convergen directamente hacia este nodo central,
+                            garantizando que cualquier falla individual en un
+                            cable o dispositivo móvil no afecte el funcionamiento
+                            del resto de la red doméstica.
+                        </p>
+                    </li>
+
+                </ol>
+
+            </article>
+
+            <!-- 2.2 ESQUEMA -->
+            <article id="tema22">
+
+                <h2>2.2. Esquema Físico y Lógico de Conexión</h2>
+
+                <p>
+                    El siguiente esquema representa una red doméstica WLAN,
+                    en la que el router recibe el servicio del proveedor de Internet
+                    y distribuye la conexión a los equipos de la vivienda.
+                </p>
+
+                <figure class="network-figure">
+                    <img src="imagenes/redDomestica.jpg" alt="Diagrama de una red doméstica con router, Smart TV, laptop, consola, teléfonos y otros equipos" loading="lazy">
+                    <figcaption>Figura 5. Ejemplo de una red doméstica con dispositivos conectados al router mediante enlaces cableados e inalámbricos.</figcaption>
+                </figure>
+
+
+                <h3>Interpretación técnica del esquema:</h3>
+
+                <ul>
+
+                    <li>
+                        <strong>Enlaces Cableados (Líneas continuas negras):</strong>
+                        Conectan las 2 Computadoras de escritorio y el Smart TV
+                        directamente a los puertos LAN (RJ-45) del Módem-Router
+                        mediante cable UTP Cat 6. Esto garantiza baja latencia
+                        para videollamadas, descargas pesadas y reproducción de
+                        contenido multimedia en alta definición sin cortes.
+                    </li>
+
+                    <li>
+                        <strong>Enlaces Inalámbricos (Líneas discontinuas/punteadas):</strong>
+                        Conectan los 3 Celulares y la Impresora inalámbrica
+                        mediante ondas Wi-Fi, permitiendo movilidad total a
+                        los usuarios e impresión remota desde cualquier equipo
+                        de la red sin cables adicionales.
+                    </li>
+
+                </ul>
+
+            </article>
+
+            <!-- 2.3 DIRECCIONAMIENTO -->
+            <article id="tema23">
+
+                <h2>2.3. Propuesta de Direccionamiento IPv4</h2>
+
+                <p>
+                    Para mantener una administración estructurada y evitar
+                    conflictos de red dentro del segmento 192.168.1.0/24
+                    (Máscara de subred 255.255.255.0), se asignan las siguientes
+                    direcciones IPv4 correlativas:
+                </p>
+
+                <div class="table-wrap">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>N.º</th>
+                            <th>Dispositivo Final</th>
+                            <th>Medio de Conexión</th>
+                            <th>Dirección IPv4</th>
+                            <th>Máscara de Subred</th>
+                            <th>Puerta de Enlace (Gateway)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Módem-Router (Nodo Principal Central)</td>
+                            <td>WAN/LAN</td>
+                            <td>192.168.1.1</td>
+                            <td>255.255.255.0</td>
+                            <td>—</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Computadora de escritorio 1</td>
+                            <td>Cableado (Ethernet)</td>
+                            <td>192.168.1.2</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Computadora de escritorio 2</td>
+                            <td>Cableado (Ethernet)</td>
+                            <td>192.168.1.3</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Celular 1</td>
+                            <td>Inalámbrico (Wi-Fi)</td>
+                            <td>192.168.1.4</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td>Celular 2</td>
+                            <td>Inalámbrico (Wi-Fi)</td>
+                            <td>192.168.1.5</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td>Celular 3</td>
+                            <td>Inalámbrico (Wi-Fi)</td>
+                            <td>192.168.1.6</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>7</td>
+                            <td>Smart TV</td>
+                            <td>Cableado (Ethernet)</td>
+                            <td>192.168.1.7</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>8</td>
+                            <td>Impresora Wi-Fi</td>
+                            <td>Inalámbrico (Wi-Fi)</td>
+                            <td>192.168.1.8</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.1.1</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+                </div>
+                <p class="table-note">Nota: las direcciones indicadas son una propuesta de configuración para el ejercicio académico; en una instalación real pueden asignarse mediante DHCP o reservarse según la administración del router.</p>
+
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- CAPITULO III -->
+        <section>
+
+            <h1>CAPÍTULO III: ANÁLISIS TÉCNICO Y CONCLUSIONES</h1>
+
+            <!-- 3.1 PREGUNTAS -->
+            <article id="tema31">
+
+                <h2>3.1. Desarrollo de las Preguntas de Análisis</h2>
+
+                <ol>
+
+                    <li>
+
+                        <strong>¿Por qué sería conveniente utilizar un router inalámbrico?</strong>
+
+                        <p>
+                            Porque resulta más fácil de configurar, es más económico
+                            al ahorrar en cableado por toda la casa y permite
+                            conectar dispositivos móviles con total comodidad.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>¿Qué ventajas ofrece utilizar DHCP?</strong>
+
+                        <p>
+                            El protocolo DHCP se encarga de asignar direcciones IP
+                            de forma automática a las computadoras y dispositivos
+                            conectados, evitando que un técnico tenga que
+                            configurarlas manualmente y previniendo errores
+                            de duplicidad.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>¿Qué sucedería si dos dispositivos tienen la misma dirección IP?</strong>
+
+                        <p>
+                            Se produce un conflicto de direcciones IP dentro de
+                            la red, lo que ocasiona intermitencia o pérdida de
+                            conexión a Internet en ambos equipos al compartir
+                            el mismo identificador.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>¿Qué medidas de seguridad implementarías para proteger la red Wi-Fi?</strong>
+
+                        <p>
+                            Configurar una contraseña segura que combine letras,
+                            números y símbolos (bajo cifrado WPA2/WPA3), además
+                            de cambiar el nombre predeterminado del router (SSID)
+                            para evitar que sea fácilmente identificado por terceros.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+            </article>
+
+            <!-- 3.2 CONCLUSIONES -->
+            <article id="tema32">
+
+                <h2>3.2. Conclusiones</h2>
+
+                <ul>
+
+                    <li>
+                        La combinación de conexión inalámbrica (WLAN) y cableada
+                        permite cubrir eficientemente las necesidades de los
+                        dispositivos móviles y fijos del hogar.
+                    </li>
+
+                    <li>
+                        La topología en estrella centralizada en un Módem-Router
+                        facilita la administración de la red doméstica y evita
+                        que fallos individuales afecten a los demás equipos.
+                    </li>
+
+                    <li>
+                        Un direccionamiento IPv4 ordenado (192.168.1.0/24),
+                        junto con DHCP y medidas básicas de seguridad Wi-Fi,
+                        garantiza una red estable y protegida.
+                    </li>
+
+                </ul>
+
+            </article>
+
+            <!-- 3.3 BIBLIOGRAFIA -->
+            <article id="tema33">
+
+                <h2>3.3. Referencias Bibliográficas</h2>
+
+                <ul>
+
+                    <li>
+                        Tanenbaum, A. S., &amp; Wetherall, D. J. (2012).
+                        <em>Redes de computadoras</em> (5.ª ed.).
+                        Pearson Educación.
+                    </li>
+
+                    <li>
+                        Cisco Networking Academy. (2023).
+                        <em>Introducción a las redes (CCNA v7)</em>.
+                        Cisco Systems.
+                    </li>
+
+                </ul>
+
+            </article>
+
+        </section>
+
+
+        <!-- GESTIÓN INTERACTIVA DE EQUIPOS: CRUD -->
+        <section id="gestion-equipos">
+            <h1>4. Gestión de equipos de red</h1>
+            <p>
+                Esta herramienta permite administrar los dispositivos que forman parte de una red doméstica.
+                Puedes registrar nuevos equipos, consultar los existentes, modificar sus datos y eliminarlos.
+            </p>
+            <article class="crud-panel">
+                <div class="crud-heading">
+                    <div>
+                        <span class="crud-kicker">HERRAMIENTA INTERACTIVA · CRUD</span>
+                        <h2>Administrador de equipos</h2>
+                        <p>Inventario básico de dispositivos conectados a la red doméstica.</p>
+                    </div>
+                    <span class="crud-chip">Red doméstica</span>
+                </div>
+                <div class="crud-stats" aria-live="polite">
+                    <div class="crud-stat"><span>Total de equipos</span><strong id="totalEquipos">0</strong></div>
+                    <div class="crud-stat"><span>Activos</span><strong id="equiposActivos">0</strong></div>
+                    <div class="crud-stat"><span>Inactivos</span><strong id="equiposInactivos">0</strong></div>
+                </div>
+                <form id="equipoForm" class="crud-form">
+                    <input type="hidden" id="equipoId">
+                    <div class="crud-form-title">
+                        <h3 id="formTitle">Registrar un equipo</h3>
+                        <span>Completa los datos del dispositivo</span>
+                    </div>
+                    <div class="crud-fields">
+                        <label>Nombre del equipo<input id="nombreEquipo" type="text" placeholder="Ej. Router principal" maxlength="45" required></label>
+                        <label>Tipo de equipo
+                            <select id="tipoEquipo" required>
+                                <option value="">Selecciona un tipo</option>
+                                <option>Router</option><option>Switch</option><option>Access Point</option>
+                                <option>Computadora</option><option>Laptop</option><option>Smart TV</option>
+                                <option>Impresora</option><option>Otro</option>
+                            </select>
+                        </label>
+                        <label>Marca / modelo<input id="marcaEquipo" type="text" placeholder="Ej. TP-Link Archer C6" maxlength="55" required></label>
+                        <label>Dirección IP<input id="ipEquipo" type="text" placeholder="192.168.1.10" inputmode="decimal" required></label>
+                        <label>Estado
+                            <select id="estadoEquipo" required><option value="Activo">Activo</option><option value="Inactivo">Inactivo</option></select>
+                        </label>
+                    </div>
+                    <div class="crud-form-actions">
+                        <button class="crud-primary" type="submit" id="guardarEquipo">+ Registrar equipo</button>
+                        <button class="crud-secondary" type="button" id="cancelarEdicion" hidden>Cancelar edición</button>
+                    </div>
+                    <p id="mensajeCrud" class="crud-message" role="status" aria-live="polite"></p>
+                </form>
+                <div class="crud-table-header">
+                    <div><h3>Equipos registrados</h3><span id="contadorRegistros">0 registros</span></div>
+                    <label class="crud-search">Buscar equipo<input type="search" id="buscarEquipo" placeholder="Nombre, tipo o IP..."></label>
+                </div>
+                <div class="table-wrap crud-table-wrap">
+                    <table class="crud-table">
+                        <thead><tr><th>ID</th><th>Equipo</th><th>Tipo</th><th>Marca / modelo</th><th>Dirección IP</th><th>Estado</th><th>Acciones</th></tr></thead>
+                        <tbody id="listaEquipos"></tbody>
+                    </table>
+                </div>
+                <p id="sinResultados" class="crud-empty" hidden>No se encontraron equipos. Registra uno nuevo o cambia la búsqueda.</p>
+                <p class="crud-footnote"><strong>Nota académica:</strong> los datos se guardan en el almacenamiento local de este navegador mediante LocalStorage. No se envían a un servidor ni constituyen una base de datos compartida.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- CIERRE -->
+    <footer>
+
+        <div class="footer-mark">⌁ NETWORK</div>
+
+        <p class="footer-title">FIN DEL PROYECTO INTEGRADOR I</p>
+        <p>GRUPO 5 - LIMA, PERÚ - 2026</p>
+
+    </footer>
+
+
+<script>
+// Resalta en el menú la sección que se está visitando.
+const navLinks = document.querySelectorAll('.nav-links a');
+const observedSections = document.querySelectorAll('main section[id], main article[id]');
+if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+            }
+        });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    observedSections.forEach(section => observer.observe(section));
+}
+
+// CRUD de equipos de red usando LocalStorage.
+(() => {
+    const STORAGE_KEY = 'networkEquiposCRUD_v1';
+    const $ = id => document.getElementById(id);
+    const form = $('equipoForm');
+    if (!form) return;
+
+    const ejemplos = [
+        { id: 1, nombre: 'Router principal', tipo: 'Router', marca: 'TP-Link Archer C6', ip: '192.168.1.1', estado: 'Activo' },
+        { id: 2, nombre: 'Computadora de escritorio', tipo: 'Computadora', marca: 'HP', ip: '192.168.1.10', estado: 'Activo' },
+        { id: 3, nombre: 'Smart TV sala', tipo: 'Smart TV', marca: 'Samsung', ip: '192.168.1.20', estado: 'Inactivo' }
+    ];
+    let equipos = [];
+    try {
+        const guardados = localStorage.getItem(STORAGE_KEY);
+        equipos = guardados ? JSON.parse(guardados) : ejemplos;
+        if (!Array.isArray(equipos)) equipos = ejemplos;
+    } catch (error) {
+        equipos = ejemplos;
+        $('mensajeCrud').textContent = 'No se pudo leer el almacenamiento local. Puedes seguir usando la tabla durante esta sesión.';
+    }
+
+    const guardar = () => {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(equipos)); }
+        catch (error) { mostrarMensaje('No se pudieron guardar los cambios en este navegador.', true); }
+    };
+    const escapar = valor => String(valor).replace(/[&<>"']/g, caracter => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[caracter]));
+    const mostrarMensaje = (texto, error = false) => {
+        $('mensajeCrud').textContent = texto;
+        $('mensajeCrud').classList.toggle('is-error', error);
+    };
+    const render = () => {
+        const consulta = $('buscarEquipo').value.trim().toLowerCase();
+        const filtrados = equipos.filter(e => [e.nombre, e.tipo, e.marca, e.ip, e.estado].join(' ').toLowerCase().includes(consulta));
+        $('listaEquipos').innerHTML = filtrados.map(e => `
+            <tr>
+                <td>#${e.id}</td><td class="device-name">${escapar(e.nombre)}</td><td>${escapar(e.tipo)}</td>
+                <td>${escapar(e.marca)}</td><td><code>${escapar(e.ip)}</code></td>
+                <td><span class="status-pill ${e.estado === 'Activo' ? 'status-active' : 'status-inactive'}">${escapar(e.estado)}</span></td>
+                <td><div class="row-actions"><button type="button" class="edit-btn" data-edit="${e.id}">Editar</button><button type="button" class="delete-btn" data-delete="${e.id}">Eliminar</button></div></td>
+            </tr>`).join('');
+        $('sinResultados').hidden = filtrados.length !== 0;
+        $('contadorRegistros').textContent = `${filtrados.length} ${filtrados.length === 1 ? 'registro' : 'registros'}`;
+        $('totalEquipos').textContent = equipos.length;
+        $('equiposActivos').textContent = equipos.filter(e => e.estado === 'Activo').length;
+        $('equiposInactivos').textContent = equipos.filter(e => e.estado === 'Inactivo').length;
+    };
+    const limpiarFormulario = () => {
+        form.reset(); $('equipoId').value = ''; $('formTitle').textContent = 'Registrar un equipo';
+        $('guardarEquipo').textContent = '+ Registrar equipo'; $('cancelarEdicion').hidden = true;
+    };
+    const ipValida = ip => {
+        const partes = ip.trim().split('.');
+        return partes.length === 4 && partes.every(p => /^\d{1,3}$/.test(p) && Number(p) >= 0 && Number(p) <= 255);
+    };
+
+    form.addEventListener('submit', event => {
+        event.preventDefault();
+        const idActual = $('equipoId').value;
+        const registro = {
+            nombre: $('nombreEquipo').value.trim(), tipo: $('tipoEquipo').value,
+            marca: $('marcaEquipo').value.trim(), ip: $('ipEquipo').value.trim(), estado: $('estadoEquipo').value
+        };
+        if (!ipValida(registro.ip)) { mostrarMensaje('Escribe una dirección IPv4 válida, por ejemplo 192.168.1.15.', true); $('ipEquipo').focus(); return; }
+        if (equipos.some(e => e.ip === registro.ip && String(e.id) !== idActual)) { mostrarMensaje('Esa dirección IP ya está registrada. Utiliza otra para evitar duplicados.', true); $('ipEquipo').focus(); return; }
+        if (idActual) {
+            equipos = equipos.map(e => String(e.id) === idActual ? { ...e, ...registro } : e);
+            mostrarMensaje('Equipo actualizado correctamente.');
+        } else {
+            const nuevoId = equipos.length ? Math.max(...equipos.map(e => Number(e.id) || 0)) + 1 : 1;
+            equipos.push({ id: nuevoId, ...registro });
+            mostrarMensaje('Equipo registrado correctamente.');
+        }
+        guardar(); limpiarFormulario(); render();
+    });
+
+    $('listaEquipos').addEventListener('click', event => {
+        const editar = event.target.closest('[data-edit]');
+        const eliminar = event.target.closest('[data-delete]');
+        if (editar) {
+            const equipo = equipos.find(e => e.id === Number(editar.dataset.edit));
+            if (!equipo) return;
+            $('equipoId').value = equipo.id; $('nombreEquipo').value = equipo.nombre;
+            $('tipoEquipo').value = equipo.tipo; $('marcaEquipo').value = equipo.marca;
+            $('ipEquipo').value = equipo.ip; $('estadoEquipo').value = equipo.estado;
+            $('formTitle').textContent = 'Modificar equipo'; $('guardarEquipo').textContent = 'Guardar cambios';
+            $('cancelarEdicion').hidden = false; mostrarMensaje('Editando el equipo seleccionado.');
+            $('nombreEquipo').focus(); form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        if (eliminar) {
+            const id = Number(eliminar.dataset.delete);
+            const equipo = equipos.find(e => e.id === id);
+            if (equipo && confirm(`¿Seguro que deseas eliminar "${equipo.nombre}"?`)) {
+                equipos = equipos.filter(e => e.id !== id); guardar(); render();
+                if ($('equipoId').value === String(id)) limpiarFormulario();
+                mostrarMensaje('Equipo eliminado correctamente.');
+            }
+        }
+    });
+    $('cancelarEdicion').addEventListener('click', () => { limpiarFormulario(); mostrarMensaje('Edición cancelada.'); });
+    $('buscarEquipo').addEventListener('input', render);
+    render();
+})();
+</script>
+</body>
+</html>
